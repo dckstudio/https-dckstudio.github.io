@@ -339,7 +339,7 @@
             filter: grayscale(0) contrast(1);
         }
 
-        /* Audio player section */
+        /* Audio player */
         .audio-section {
             border-top: var(--border-width) solid var(--text);
         }
@@ -348,9 +348,11 @@
             padding: 40px;
             background: transparent;
         }
-
-        .audio-container iframe {
-            filter: none;
+        
+        audio {
+            width: 100%;
+            height: 45px;
+            filter: invert(1);
         }
 
         /* Footer */
@@ -390,170 +392,4 @@
             .stills-grid { grid-template-columns: repeat(2, 1fr); }
             .logo-section { border-right: none; }
             .logo-text { font-size: 2.5rem; }
-            .item-title { font-size: 1.8rem; }
-            .vertical-grid { grid-template-columns: 1fr; }
-        }
-    </style>
-</head>
-<body>
-
-    <div class="fixed-bg"></div>
-    <div class="sidebar-line"></div>
-
-    <div class="main-wrapper">
-        <header>
-            <div class="logo-section">
-                <div class="logo-box">
-                    <img src="./assets/dckstudio_logo_W_png.png" alt="DCK Studio" id="logoImg">
-                </div>
-                <div class="logo-text">DCK<br>STUDIO</div>
-            </div>
-            <div class="nav-section">
-                <a href="mailto:dckstudio@proton.me" class="contact-link">INQUIRE</a>
-            </div>
-        </header>
-
-        <section class="hero">
-            <h1>BEYOND<br>THE FRAME</h1>
-            <div class="hero-desc-container">
-                <p class="hero-desc">
-                    Independent Creative Lab. Raw visual research, singular essays, experimental shorts 
-                    and industrial soundscapes.
-                </p>
-            </div>
-        </section>
-
-        <main class="content-grid">
-            
-            <div class="video-section">
-                
-                <div class="video-item">
-                    <div class="item-label">
-                        <span>[ MOTION_01 ]</span>
-                        <span>23H23_SILENCE</span>
-                    </div>
-                    <div class="video-box">
-                        <iframe src="https://player.vimeo.com/video/1114696618?title=0&amp;byline=0&amp;portrait=0&amp;badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                    </div>
-                    <div class="item-meta">
-                        <div class="item-title">23H23_SILENCE</div>
-                        <div class="item-tags">Direction / Editing<br>DCKSTUDIO</div>
-                    </div>
-                </div>
-
-                <div class="video-item">
-                    <div class="item-label">
-                        <span>[ MOTION_02 ]</span>
-                        <span>L3 C3RCL3</span>
-                    </div>
-                    <div class="video-box">
-                        <iframe src="https://player.vimeo.com/video/1177543358?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" allowfullscreen></iframe>
-                    </div>
-                    <div class="item-meta">
-                        <div class="item-title">L3_C3RCL3_RIPPLES</div>
-                        <div class="item-tags">Œuvre vidéo / Art et Sacré<br>BløwYøurMind Prøductiøn // 2026</div>
-                    </div>
-                </div>
-
-                <div class="video-item">
-                    <div class="item-label">
-                        <span>[ MOTION_03 ]</span>
-                        <span>SEEK THE SILENT</span>
-                    </div>
-                    <div class="video-box">
-                        <iframe src="https://player.vimeo.com/video/1084050122?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" allowfullscreen></iframe>
-                    </div>
-                    <div class="item-meta">
-                        <div class="item-title">SEEK_THE_SILENT</div>
-                        <div class="item-tags">Fashion video essais<br>DCKSTUDIO // 2026</div>
-                    </div>
-                </div>
-
-                <div class="video-item">
-                    <div class="item-label">
-                        <span>[ MOTION_04 ]</span>
-                        <span>ONIRIC MOMENT</span>
-                    </div>
-                    <div class="video-box">
-                        <iframe src="https://player.vimeo.com/video/1084048880?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" allowfullscreen></iframe>
-                    </div>
-                    <div class="item-meta">
-                        <div class="item-title">ONIRIC_MOMENT</div>
-                        <div class="item-tags">Fashion style essais<br>DCKSTUDIO // 2026</div>
-                    </div>
-                </div>
-
-                <div class="video-item">
-                    <div class="item-label">
-                        <span>[ MOTION_05 ]</span>
-                        <span>LOST HASANKEYF</span>
-                    </div>
-                    <div class="video-box">
-                        <iframe src="https://player.vimeo.com/video/1063410348?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" allowfullscreen></iframe>
-                    </div>
-                    <div class="item-meta">
-                        <div class="item-title">LOST_HASANKEYF</div>
-                        <div class="item-tags">Video Essay / DCKSTUDIO<br>2026</div>
-                    </div>
-                </div>
-
-                <div class="video-item">
-                    <div class="item-label">
-                        <span>[ MOTION_06 ]</span>
-                        <span>ATARI TEENAGE RIOT</span>
-                    </div>
-                    <div class="video-box">
-                        <iframe src="https://player.vimeo.com/video/1063409320?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" allowfullscreen></iframe>
-                    </div>
-                    <div class="item-meta">
-                        <div class="item-title">ATARI_TEENAGE_RIOT</div>
-                        <div class="item-tags">Teaser / Addict Tv & DCKSTUDIO<br>2025</div>
-                    </div>
-                </div>
-
-                <div class="video-item">
-                    <div class="item-label">
-                        <span>[ MOTION_07 ]</span>
-                        <span>REVOLTING COCKS</span>
-                    </div>
-                    <div class="video-box">
-                        <iframe src="https://player.vimeo.com/video/1063404223?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" allowfullscreen></iframe>
-                    </div>
-                    <div class="item-meta">
-                        <div class="item-title">REVOLTING_COCKS</div>
-                        <div class="item-tags">Interview / AddictTV<br>2026</div>
-                    </div>
-                </div>
-
-            </div>
-
-            <div class="vertical-section">
-                <div class="item-label">
-                    <span>[ VERTICAL_EDITS ]</span>
-                    <span>9:16 FORMAT</span>
-                </div>
-                <div class="vertical-grid">
-                    
-                    <div class="vertical-item">
-                        <div class="vertical-video-box">
-                            <iframe src="https://player.vimeo.com/video/1182381695?title=0&amp;byline=0&amp;portrait=0&amp;badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                        </div>
-                        <div class="vertical-meta">
-                            <div class="vertical-title">FASHION_REEL</div>
-                            <div class="vertical-tags">Street Casting<br>2026</div>
-                        </div>
-                    </div>
-                    
-                    <div class="vertical-item">
-                        <div class="vertical-video-box">
-                            <iframe src="https://player.vimeo.com/video/1131127996?title=0&amp;byline=0&amp;portrait=0&amp;badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-                        </div>
-                        <div class="vertical-meta">
-                            <div class="vertical-title">CAPSULE_TAO_B</div>
-                            <div class="vertical-tags">L3_C3RCL3 / KØЛØ-RIPPLES<br>BløwYøurMind</div>
-                        </div>
-                    </div>
-                    
-                    <div class="vertical-item">
-                        <div class="vertical-video-box">
-                            <iframe src="https://player.vimeo.com/video/1131030824?title=0&amp;byline=0&amp;portrait=0&amp;badge=0&amp;autopause=0&
+            .item-title { font-size:
